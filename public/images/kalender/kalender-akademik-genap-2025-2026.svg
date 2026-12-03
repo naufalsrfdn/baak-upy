@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850">
+  <defs>
+    <linearGradient id="headerGradGenap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2545" />
+      <stop offset="50%" stop-color="#144E78" />
+      <stop offset="100%" stop-color="#071A31" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="106%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0B2545" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1200" height="850" fill="#F8FAFC" />
+  
+  <!-- Outer Border -->
+  <rect x="15" y="15" width="1170" height="820" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  <rect x="23" y="23" width="1154" height="804" rx="8" fill="none" stroke="#0B2545" stroke-opacity="0.15" stroke-width="1" />
+
+  <!-- Top Header Banner -->
+  <rect x="25" y="25" width="1150" height="135" rx="8" fill="url(#headerGradGenap)" />
+  <rect x="25" y="156" width="1150" height="5" fill="url(#goldGrad)" />
+
+  <g id="header-text">
+    <text x="600" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FCD34D" text-anchor="middle" letter-spacing="2">
+      YPLP PT PGRI YOGYAKARTA • UNIVERSITAS PGRI YOGYAKARTA
+    </text>
+    <text x="600" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+      KALENDER AKADEMIK SEMESTER GENAP TA 2025/2026
+    </text>
+    <text x="600" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+      BIRO ADMINISTRASI AKADEMIK (BAAK) • PERIODE FEBRUARI 2026 – JULI 2026
+    </text>
+    <text x="600" y="132" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-style="italic" fill="#93C5FD" text-anchor="middle">
+      Sesanti: &quot;Humanis, Glokal, dan Entrepreneur&quot;
+    </text>
+  </g>
+
+  <!-- 6 Monthly Calendar Cards Grid (Februari, Maret, April, Mei, Juni, Juli) -->
+
+  <!-- Card 1: FEBRUARI 2026 -->
+  <g transform="translate(45, 178)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">FEBRUARI 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#DBEAFE" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Her-Registrasi &amp; KRS Genap (2-20 Feb)</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Kuliah Perdana Genap (23 Feb)</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#DCFCE7" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#166534" text-anchor="middle">Konsultasi Dosen Pembimbing Akademik</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Batas Pembayaran SPP Tahap 1 Genap: 13 Feb</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#0B2545">• Pengisian KRS di SYNTHESIS: 9 – 20 Feb</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#DC2626">• Libur Isra Mi'raj &amp; Tahun Baru Imlek</text>
+  </g>
+
+  <!-- Card 2: MARET 2026 -->
+  <g transform="translate(425, 178)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">MARET 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Perkuliahan Minggu 2 – 5</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#F3E8FF" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#6B21A8" text-anchor="middle">Revisi KRS (KPRS) Semester Genap</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#E2E8F0" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#475569" text-anchor="middle">Libur Hari Raya Idul Fitri 1447 H</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Masa KPRS Genap: 2 – 13 Maret 2026</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#0B2545">• Batas Permohonan Cuti Genap: 20 Maret</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#DC2626">• Libur Idul Fitri: Akhir Maret 2026</text>
+  </g>
+
+  <!-- Card 3: APRIL 2026 -->
+  <g transform="translate(805, 178)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">APRIL 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Perkuliahan Minggu 6 – 7</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#FEE2E2" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#991B1B" text-anchor="middle">Ujian Tengah Semester (UTS Genap)</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#DCFCE7" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#166534" text-anchor="middle">Pendaftaran Wisuda Periode II Dibuka</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Pelaksanaan UTS Genap: 20 – 30 April 2026</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#0B2545">• Syarat UTS: Lunas SPP Tahap 1 &amp; Presensi &gt;= 75%</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#0B2545">• Pembayaran SPP Tahap 2: Mulai 25 April</text>
+  </g>
+
+  <!-- Card 4: MEI 2026 -->
+  <g transform="translate(45, 415)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">MEI 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Perkuliahan Pasca UTS (Minggu 9 – 12)</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#DBEAFE" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Entri Nilai UTS &amp; Evaluasi Dosen</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#FEF9C3" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#854D0E" text-anchor="middle">Upacara Wisuda Periode II UPY</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Batas Pengumuman Nilai UTS: 15 Mei</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#166534">• Pelaksanaan Wisuda Sarjana &amp; Magister</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#DC2626">• Libur Hari Buruh &amp; Kenaikan Isa Almasih</text>
+  </g>
+
+  <!-- Card 5: JUNI 2026 -->
+  <g transform="translate(425, 415)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">JUNI 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Akhir Perkuliahan &amp; Minggu Tenang</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#FEE2E2" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#991B1B" text-anchor="middle">Ujian Akhir Semester (UAS Genap)</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#DCFCE7" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#166534" text-anchor="middle">Sidang Skripsi &amp; Tesis Gelombang Akhir</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Akhir Kuliah Genap: 12 Juni 2026</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#0B2545">• Pelaksanaan UAS Genap: 15 – 26 Juni</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#0B2545">• Syarat UAS: Lunas Seluruh SPP TA 2025/2026</text>
+  </g>
+
+  <!-- Card 6: JULI 2026 -->
+  <g transform="translate(805, 415)">
+    <rect width="350" height="225" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 342 0 Q 350 0 350 8 L 350 36 L 0 36 Z" fill="#0B2545" />
+    <text x="175" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">JULI 2026</text>
+    
+    <text x="25" y="52" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">MIN</text>
+    <text x="75" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEN</text>
+    <text x="125" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SEL</text>
+    <text x="175" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">RAB</text>
+    <text x="225" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">KAM</text>
+    <text x="275" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">JUM</text>
+    <text x="325" y="52" font-size="10" font-weight="bold" fill="#475569" text-anchor="middle">SAB</text>
+    <line x1="10" y1="58" x2="340" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <rect x="60" y="65" width="230" height="20" rx="4" fill="#DBEAFE" />
+    <text x="175" y="79" font-size="9.5" font-weight="bold" fill="#1E40AF" text-anchor="middle">Batas Input Nilai UAS Genap (KHS)</text>
+
+    <rect x="60" y="92" width="230" height="20" rx="4" fill="#DCFCE7" />
+    <text x="175" y="106" font-size="9.5" font-weight="bold" fill="#166534" text-anchor="middle">Masa Semester Antara / Remidi</text>
+
+    <rect x="60" y="119" width="230" height="20" rx="4" fill="#FEF3C7" />
+    <text x="175" y="133" font-size="9.5" font-weight="bold" fill="#92400E" text-anchor="middle">Persiapan Tahun Akademik Baru 2026/2027</text>
+
+    <rect x="15" y="148" width="320" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="25" y="166" font-size="10" font-weight="bold" fill="#0B2545">• Batas Input Nilai UAS: 10 Juli 2026</text>
+    <text x="25" y="183" font-size="10" font-weight="bold" fill="#0B2545">• Pengumuman KHS Genap: 13 Juli 2026</text>
+    <text x="25" y="200" font-size="10" font-weight="bold" fill="#0B2545">• Pelaksanaan Semester Antara: 13 – 31 Juli</text>
+  </g>
+
+  <!-- Bottom Legend -->
+  <g transform="translate(45, 655)">
+    <rect width="1110" height="155" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    
+    <text x="20" y="24" font-size="12" font-weight="bold" fill="#0B2545">KETERANGAN &amp; KODE WARNA JADWAL AKADEMIK SEMESTER GENAP:</text>
+    
+    <rect x="20" y="38" width="16" height="16" rx="3" fill="#DBEAFE" stroke="#93C5FD" />
+    <text x="44" y="50" font-size="11" font-weight="600" fill="#1E293B">Her-Registrasi &amp; KRS Semester Genap</text>
+
+    <rect x="280" y="38" width="16" height="16" rx="3" fill="#FEF3C7" stroke="#FCD34D" />
+    <text x="304" y="50" font-size="11" font-weight="600" fill="#1E293B">Perkuliahan Aktif Tatap Muka &amp; Praktikum</text>
+
+    <rect x="620" y="38" width="16" height="16" rx="3" fill="#FEE2E2" stroke="#FCA5A5" />
+    <text x="644" y="50" font-size="11" font-weight="600" fill="#1E293B">Ujian Tengah &amp; Akhir Semester (UTS / UAS)</text>
+
+    <rect x="910" y="38" width="16" height="16" rx="3" fill="#FEF9C3" stroke="#FDE047" />
+    <text x="934" y="50" font-size="11" font-weight="600" fill="#1E293B">Wisuda Periode II &amp; Yudisium</text>
+
+    <line x1="20" y1="68" x2="1090" y2="68" stroke="#E2E8F0" stroke-width="1" />
+    
+    <text x="20" y="88" font-size="10.5" fill="#475569">
+      1. Batas akhir pengurusan cuti akademik semester genap adalah 20 Maret 2026. Permohonan diajukan lewat BAAK.
+    </text>
+    <text x="20" y="105" font-size="10.5" fill="#475569">
+      2. Pendaftaran wisuda dan verifikasi ijazah dilakukan secara mandiri melalui website BAAK UPY atau loket tatap muka.
+    </text>
+    <text x="20" y="122" font-size="10.5" fill="#475569">
+      3. Layanan administrasi akademik: Loket BAAK Gd. A Lt. 1 Kampus UPY Sonosewu, Senin – Jumat 08.00 – 16.00 WIB.
+    </text>
+    
+    <text x="1090" y="142" font-size="10" font-weight="bold" fill="#0B2545" text-anchor="end">
+      Ditetapkan oleh: Biro Administrasi Akademik (BAAK) Universitas PGRI Yogyakarta
+    </text>
+  </g>
+</svg>

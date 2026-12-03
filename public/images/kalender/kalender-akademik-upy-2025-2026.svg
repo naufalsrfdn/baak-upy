@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960">
+  <defs>
+    <linearGradient id="headerGradFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2545" />
+      <stop offset="50%" stop-color="#133E70" />
+      <stop offset="100%" stop-color="#071A31" />
+    </linearGradient>
+    <linearGradient id="goldGradFull" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="106%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0B2545" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="960" fill="#F8FAFC" />
+  <rect x="15" y="15" width="1170" height="930" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  <rect x="23" y="23" width="1154" height="914" rx="8" fill="none" stroke="#0B2545" stroke-opacity="0.15" stroke-width="1" />
+
+  <!-- Top Header Banner -->
+  <rect x="25" y="25" width="1150" height="135" rx="8" fill="url(#headerGradFull)" />
+  <rect x="25" y="156" width="1150" height="5" fill="url(#goldGradFull)" />
+
+  <g id="header-text">
+    <text x="600" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FCD34D" text-anchor="middle" letter-spacing="2">
+      YPLP PT PGRI YOGYAKARTA • UNIVERSITAS PGRI YOGYAKARTA
+    </text>
+    <text x="600" y="88" font-family="'Segoe UI', Arial, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+      KALENDER AKADEMIK TAHUN AKADEMIK 2025/2026
+    </text>
+    <text x="600" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+      BIRO ADMINISTRASI AKADEMIK (BAAK) • PROGRAM SARJANA &amp; PASCASARJANA
+    </text>
+    <text x="600" y="132" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-style="italic" fill="#93C5FD" text-anchor="middle">
+      Sesanti: &quot;Humanis, Glokal, dan Entrepreneur&quot;
+    </text>
+  </g>
+
+  <!-- 2 Large Columns: Semester Ganjil (Kiri) & Semester Genap (Kanan) -->
+  
+  <!-- KOLOM 1: SEMESTER GANJIL -->
+  <g transform="translate(45, 180)">
+    <rect width="535" height="580" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 527 0 Q 535 0 535 8 L 535 44 L 0 44 Z" fill="#0B2545" />
+    <text x="267" y="28" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+      SEMESTER GANJIL (AGUSTUS 2025 – JANUARI 2026)
+    </text>
+
+    <!-- Content Items -->
+    <g transform="translate(20, 60)">
+      <!-- Item 1 -->
+      <rect x="0" y="0" width="495" height="48" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+      <text x="15" y="20" font-size="11" font-weight="bold" fill="#1E40AF">1 – 20 AGUSTUS 2025</text>
+      <text x="15" y="36" font-size="12" font-weight="bold" fill="#0B2545">Her-Registrasi &amp; Pengisian KRS Online di SYNTHESIS</text>
+
+      <!-- Item 2 -->
+      <rect x="0" y="56" width="495" height="48" rx="6" fill="#FEF3C7" stroke="#FDE68A" />
+      <text x="15" y="76" font-size="11" font-weight="bold" fill="#92400E">25 AGUSTUS 2025</text>
+      <text x="15" y="92" font-size="12" font-weight="bold" fill="#0B2545">Awal Perkuliahan Perdana Semester Ganjil</text>
+
+      <!-- Item 3 -->
+      <rect x="0" y="112" width="495" height="48" rx="6" fill="#F3E8FF" stroke="#E9D5FF" />
+      <text x="15" y="132" font-size="11" font-weight="bold" fill="#6B21A8">1 – 12 SEPTEMBER 2025</text>
+      <text x="15" y="148" font-size="12" font-weight="bold" fill="#0B2545">Masa Perubahan KRS (KPRS) &amp; Batas Cuti Kuliah</text>
+
+      <!-- Item 4 -->
+      <rect x="0" y="168" width="495" height="48" rx="6" fill="#FEE2E2" stroke="#FECACA" />
+      <text x="15" y="188" font-size="11" font-weight="bold" fill="#991B1B">20 – 31 OKTOBER 2025</text>
+      <text x="15" y="204" font-size="12" font-weight="bold" fill="#0B2545">Ujian Tengah Semester (UTS Ganjil)</text>
+
+      <!-- Item 5 -->
+      <rect x="0" y="224" width="495" height="48" rx="6" fill="#FEF9C3" stroke="#FEF08A" />
+      <text x="15" y="244" font-size="11" font-weight="bold" fill="#854D0E">25 OKTOBER 2025</text>
+      <text x="15" y="260" font-size="12" font-weight="bold" fill="#0B2545">Upacara Wisuda Sarjana &amp; Magister Periode I</text>
+
+      <!-- Item 6 -->
+      <rect x="0" y="280" width="495" height="48" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+      <text x="15" y="300" font-size="11" font-weight="bold" fill="#1E40AF">12 DESEMBER 2025</text>
+      <text x="15" y="316" font-size="12" font-weight="bold" fill="#0B2545">Akhir Masa Perkuliahan Semester Ganjil</text>
+
+      <!-- Item 7 -->
+      <rect x="0" y="336" width="495" height="48" rx="6" fill="#FEE2E2" stroke="#FECACA" />
+      <text x="15" y="356" font-size="11" font-weight="bold" fill="#991B1B">15 – 24 DESEMBER 2025</text>
+      <text x="15" y="372" font-size="12" font-weight="bold" fill="#0B2545">Ujian Akhir Semester (UAS Ganjil)</text>
+
+      <!-- Item 8 -->
+      <rect x="0" y="392" width="495" height="48" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+      <text x="15" y="412" font-size="11" font-weight="bold" fill="#475569">9 JANUARI 2026</text>
+      <text x="15" y="428" font-size="12" font-weight="bold" fill="#0B2545">Batas Akhir Input Nilai UAS oleh Dosen</text>
+
+      <!-- Item 9 -->
+      <rect x="0" y="448" width="495" height="48" rx="6" fill="#DCFCE7" stroke="#BBF7D0" />
+      <text x="15" y="468" font-size="11" font-weight="bold" fill="#166534">12 – 31 JANUARI 2026</text>
+      <text x="15" y="484" font-size="12" font-weight="bold" fill="#0B2545">Pengumuman KHS &amp; Masa Libur Semester Ganjil</text>
+    </g>
+  </g>
+
+  <!-- KOLOM 2: SEMESTER GENAP -->
+  <g transform="translate(620, 180)">
+    <rect width="535" height="580" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <path d="M 0 8 Q 0 0 8 0 L 527 0 Q 535 0 535 8 L 535 44 L 0 44 Z" fill="#133E70" />
+    <text x="267" y="28" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+      SEMESTER GENAP (FEBRUARI 2026 – JULI 2026)
+    </text>
+
+    <!-- Content Items -->
+    <g transform="translate(20, 60)">
+      <!-- Item 1 -->
+      <rect x="0" y="0" width="495" height="48" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+      <text x="15" y="20" font-size="11" font-weight="bold" fill="#1E40AF">2 – 20 FEBRUARI 2026</text>
+      <text x="15" y="36" font-size="12" font-weight="bold" fill="#0B2545">Her-Registrasi &amp; Pengisian KRS Genap di SYNTHESIS</text>
+
+      <!-- Item 2 -->
+      <rect x="0" y="56" width="495" height="48" rx="6" fill="#FEF3C7" stroke="#FDE68A" />
+      <text x="15" y="76" font-size="11" font-weight="bold" fill="#92400E">23 FEBRUARI 2026</text>
+      <text x="15" y="92" font-size="12" font-weight="bold" fill="#0B2545">Awal Perkuliahan Perdana Semester Genap</text>
+
+      <!-- Item 3 -->
+      <rect x="0" y="112" width="495" height="48" rx="6" fill="#F3E8FF" stroke="#E9D5FF" />
+      <text x="15" y="132" font-size="11" font-weight="bold" fill="#6B21A8">2 – 13 MARET 2026</text>
+      <text x="15" y="148" font-size="12" font-weight="bold" fill="#0B2545">Masa Perubahan KRS (KPRS) Semester Genap</text>
+
+      <!-- Item 4 -->
+      <rect x="0" y="168" width="495" height="48" rx="6" fill="#FEE2E2" stroke="#FECACA" />
+      <text x="15" y="188" font-size="11" font-weight="bold" fill="#991B1B">20 – 30 APRIL 2026</text>
+      <text x="15" y="204" font-size="12" font-weight="bold" fill="#0B2545">Ujian Tengah Semester (UTS Genap)</text>
+
+      <!-- Item 5 -->
+      <rect x="0" y="224" width="495" height="48" rx="6" fill="#FEF9C3" stroke="#FEF08A" />
+      <text x="15" y="244" font-size="11" font-weight="bold" fill="#854D0E">23 MEI 2026</text>
+      <text x="15" y="260" font-size="12" font-weight="bold" fill="#0B2545">Upacara Wisuda Sarjana &amp; Magister Periode II</text>
+
+      <!-- Item 6 -->
+      <rect x="0" y="280" width="495" height="48" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+      <text x="15" y="300" font-size="11" font-weight="bold" fill="#1E40AF">12 JUNI 2026</text>
+      <text x="15" y="316" font-size="12" font-weight="bold" fill="#0B2545">Akhir Masa Perkuliahan Semester Genap</text>
+
+      <!-- Item 7 -->
+      <rect x="0" y="336" width="495" height="48" rx="6" fill="#FEE2E2" stroke="#FECACA" />
+      <text x="15" y="356" font-size="11" font-weight="bold" fill="#991B1B">15 – 26 JUNI 2026</text>
+      <text x="15" y="372" font-size="12" font-weight="bold" fill="#0B2545">Ujian Akhir Semester (UAS Genap)</text>
+
+      <!-- Item 8 -->
+      <rect x="0" y="392" width="495" height="48" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+      <text x="15" y="412" font-size="11" font-weight="bold" fill="#475569">10 JULI 2026</text>
+      <text x="15" y="428" font-size="12" font-weight="bold" fill="#0B2545">Batas Akhir Input Nilai UAS Genap</text>
+
+      <!-- Item 9 -->
+      <rect x="0" y="448" width="495" height="48" rx="6" fill="#DCFCE7" stroke="#BBF7D0" />
+      <text x="15" y="468" font-size="11" font-weight="bold" fill="#166534">13 – 31 JULI 2026</text>
+      <text x="15" y="484" font-size="12" font-weight="bold" fill="#0B2545">Masa Semester Antara &amp; Pengumuman KHS Genap</text>
+    </g>
+  </g>
+
+  <!-- Bottom Banner & Contact Notice -->
+  <g transform="translate(45, 780)">
+    <rect width="1110" height="145" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <text x="25" y="30" font-size="13" font-weight="bold" fill="#0B2545">
+      KETERANGAN PENTING &amp; KETENTUAN KEPATUHAN JADWAL AKADEMIK UPY:
+    </text>
+    <text x="25" y="55" font-size="11" fill="#475569">
+      • Mahasiswa diwajibkan melakukan her-registrasi pembayaran dan pengisian KRS secara mandiri melalui portal resmi SYNTHESIS SSO (synthesis.upy.ac.id).
+    </text>
+    <text x="25" y="74" font-size="11" fill="#475569">
+      • Segala bentuk keterlambatan di luar jadwal resmi memerlukan pengajuan surat permohonan ke BAAK dengan persetujuan Dekan Fakultas terkait.
+    </text>
+    <text x="25" y="93" font-size="11" fill="#475569">
+      • Layanan tatap muka Biro Administrasi Akademik (BAAK): Gedung A Lantai 1 Sayap Kanan Kampus UPY, Senin – Jumat: 08.00 – 16.00 WIB | baak@upy.ac.id | (0274) 376808.
+    </text>
+    
+    <line x1="25" y1="110" x2="1085" y2="110" stroke="#CBD5E1" stroke-width="1" />
+    <text x="25" y="130" font-size="10.5" font-weight="bold" fill="#D97706">
+      UNIVERSITAS PGRI YOGYAKARTA — HUMANIS, GLOKAL, DAN ENTREPRENEUR
+    </text>
+    <text x="1085" y="130" font-size="10.5" font-weight="bold" fill="#0B2545" text-anchor="end">
+      Dokumen Resmi Biro Administrasi Akademik (BAAK) UPY • TA 2025/2026
+    </text>
+  </g>
+</svg>

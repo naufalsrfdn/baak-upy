@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --color-upy-navy: #0B2545;
+  --color-upy-navy-dark: #07192F;
+  --color-upy-navy-light: #133E70;
+  --color-upy-gold: #D97706;
+  --color-upy-gold-hover: #B45309;
+  --color-upy-gold-light: #FEF3C7;
+  --color-upy-slate: #F8FAFC;
+  --color-upy-border: #E2E8F0;
+}
+
+@layer base {
+  html {
+    /* Let Next.js router manage instant scroll-to-top on route navigation */
+  }
+  body {
+    background-color: #F8FAFC;
+    color: #1E293B;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Academic typography refinements - inherit parent or utility color */
+  h1, h2, h3, h4, h5, h6 {
+    color: inherit;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  /* Subtle focus styles for accessibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #0B2545;
+    outline-offset: 2px;
+  }
+}
+
+/* Formal Academic Table styling */
+.academic-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.academic-table th {
+  background-color: #0B2545;
+  color: #FFFFFF;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  border: 1px solid #0B2545;
+}
+
+.academic-table td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #E2E8F0;
+  color: #334155;
+}
+
+.academic-table tr:nth-child(even) td {
+  background-color: #F8FAFC;
+}
+
+.academic-table tr:hover td {
+  background-color: #F1F5F9;
+}

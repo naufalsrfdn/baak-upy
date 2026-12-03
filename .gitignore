@@ -1,0 +1,67 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# environment & secrets (tetap sertakan .env.example sebagai template)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# deploy archives & database dumps
+baak-deploy.zip
+*.zip
+*.sql
+*.dump
+*.bak
+
+# uploaded runtime files (tidak perlu ikut ke GitHub)
+/public/documents/uploads/*
+!/public/documents/uploads/.gitkeep
+
+# AI notes & local internal docs
+MEMORY.md
+CLAUDE.md
+AGENTS.md
+
+# logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

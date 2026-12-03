@@ -1,0 +1,15 @@
+import { redirect } from 'next/navigation';
+
+export default async function FormulirRedirectPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string; sasaran?: string }>;
+}) {
+  const { q, sasaran } = await searchParams;
+  const params = new URLSearchParams();
+  if (q) params.set('q', q);
+  if (sasaran) params.set('sasaran', sasaran);
+  const qs = params.toString();
+
+  redirect(qs ? `/download?${qs}` : '/download');
+}
