@@ -14,7 +14,8 @@ export const metadata: Metadata = {
   description: 'Layanan administrasi bagi alumni UPY: legalisir ijazah & transkrip, verifikasi instansi kerja, SKPI, dan perbaikan data PDDIKTI.',
 };
 
-export const revalidate = 60;
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
 
 export default async function PojokAlumniPage() {
   const contents = await db.alumniContent.findMany({

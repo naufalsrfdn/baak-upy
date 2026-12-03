@@ -16,7 +16,8 @@ import {
   LogOut,
   ExternalLink,
   Star,
-  ShieldCheck
+  ShieldCheck,
+  GraduationCap
 } from 'lucide-react';
 
 export default function AdminNav({ userName }: { userName: string }) {
@@ -38,6 +39,7 @@ export default function AdminNav({ userName }: { userName: string }) {
     { title: 'Rating & Ulasan Layanan', href: '/admin/daftar-tamu', icon: Star },
     { title: 'Layanan Akademik', href: '/admin/services', icon: FolderKanban },
     { title: 'Formulir & Dokumen', href: '/admin/forms', icon: FileText },
+    { title: 'Maba & Alumni', href: '/admin/maba-alumni', icon: GraduationCap },
     { title: 'Akreditasi', href: '/admin/accreditation', icon: ShieldCheck },
     { title: 'Pengumuman', href: '/admin/announcements', icon: Bell },
     { title: 'Berita BAAK', href: '/admin/news', icon: Newspaper },

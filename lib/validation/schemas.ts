@@ -133,3 +133,12 @@ export const accreditationSchema = z.object({
   isPublished: z.boolean().default(true),
 });
 
+export const mabaAlumniContentSchema = z.object({
+  title: z.string().min(3, 'Judul panduan minimal 3 karakter'),
+  category: z.string().min(1, 'Kategori wajib dipilih'),
+  summary: z.string().min(5, 'Ringkasan minimal 5 karakter'),
+  content: z.string().min(10, 'Isi panduan minimal 10 karakter'),
+  orderIndex: z.coerce.number().int().min(0).default(0),
+  isPublished: z.boolean().default(true),
+});
+

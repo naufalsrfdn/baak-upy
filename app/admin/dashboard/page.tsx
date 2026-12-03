@@ -20,6 +20,7 @@ import {
   Settings,
   AlertCircle,
   ChevronRight,
+  GraduationCap,
 } from 'lucide-react';
 import { formatDateIndo } from '@/lib/utils';
 
@@ -56,6 +57,8 @@ export default async function AdminDashboardPage() {
     totalNews,
     totalFaqs,
     totalAccreditations,
+    totalMaba,
+    totalAlumni,
     totalGuests,
     todayGuests,
     ratingAggregate,
@@ -71,6 +74,8 @@ export default async function AdminDashboardPage() {
     db.news.count(),
     db.fAQ.count(),
     db.accreditation.count(),
+    db.mabaContent.count(),
+    db.alumniContent.count(),
     db.guestVisit.count(),
     db.guestVisit.count({
       where: { visitDate: { gte: startOfToday, lte: endOfToday } },
@@ -140,6 +145,12 @@ export default async function AdminDashboardPage() {
       count: `${totalForms} form • ${totalDocuments} dok`,
       href: '/admin/forms',
       icon: FileText,
+    },
+    {
+      title: 'Pojok Maba & Alumni',
+      count: `${totalMaba} maba • ${totalAlumni} alumni`,
+      href: '/admin/maba-alumni',
+      icon: GraduationCap,
     },
     {
       title: 'Data Akreditasi',

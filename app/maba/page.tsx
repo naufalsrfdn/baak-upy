@@ -14,7 +14,8 @@ export const metadata: Metadata = {
   description: 'Pusat panduan penting mahasiswa baru UPY: registrasi, alur pengisian KRS, kamus istilah akademik, dan syarat kelulusan cumlaude.',
 };
 
-export const revalidate = 60;
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
 
 export default async function PojokMabaPage() {
   const [contents, calendarSettings] = await Promise.all([
